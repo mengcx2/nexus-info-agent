@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexus Info Agent</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<canvas id="bg-canvas"></canvas>
+<div class="container">
+<header><h1>Nexus Info Agent</h1><p>万象之树 · 信息汇聚与智能洞察</p></header>
+<div class="main-panel">
+<div class="stats-row" id="stats-row"></div>
+<div class="glass-card">
+<div class="toolbar">
+<button onclick="refreshAll()">刷新数据</button>
+<div class="source-filter" id="source-filter"></div>
+<span id="update-time"></span>
+</div>
+</div>
+<div class="article-list" id="article-list"><div class="loading">聆听万象之声</div></div>
+</div>
+<div class="sidebar">
+<div class="glass-card"><h3>热点关键词</h3><div class="keyword-cloud" id="keyword-cloud"></div></div>
+<div class="glass-card"><h3>来源分布</h3><div class="source-stats" id="source-stats"></div></div>
+</div>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
